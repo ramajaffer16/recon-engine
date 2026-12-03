@@ -1,0 +1,11 @@
+transaction_id,reference,amount,value_date,narration
+BNK-0001,REF-100231,"1,500.00",2026-03-02,Merchant settlement
+BNK-0002,REF-100232,250.00,2026-03-02,Paybill collection
+BNK-0003,REF-100233,"12,000.00",2026-03-02,Bulk disbursement
+BNK-0004,REF-100234,780.50,2026-03-03,Card settlement
+BNK-0005,,3000.00,2026-03-03,Agent cash deposit
+BNK-0006,REF-100236,99.99,2026-03-03,Subscription
+BNK-0007,REF-100237,450.00,2026-03-04,Utility payment
+BNK-0007,REF-100237,450.00,2026-03-04,Utility payment
+BNK-0008,REF-100238,2200.00,2026-03-04,Merchant settlement
+BNK-0009,REF-100239,abc,2026-03-04,Corrupted row
